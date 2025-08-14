@@ -1,0 +1,143 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #fff4ef 10%, #fffcf9 100%);
+  margin: 0;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 30px 35px;
+  box-shadow: 0 6px 20px rgba(255, 157, 104, 0.2);
+  box-sizing: border-box;
+}
+
+h1 {
+  color: #d85d31;
+  text-align: center;
+  font-weight: 700;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.subheading {
+  text-align: center;
+  color: #a64b2a;
+  margin-bottom: 25px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;            
+  max-width: 1000px;    
+  margin: 0 auto;        
+}
+
+.card {
+  background-color: #fff7f2;
+  border: 1px solid #ffd8c2;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(255, 183, 138, 0.15);
+  position: relative;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  box-sizing: border-box;
+  color: #a64b2a;
+  text-decoration: none;
+  font-size: 140px;
+  min-height: 150px;
+}
+
+.card:hover {
+  box-shadow: 0 10px 22px rgba(255, 152, 106, 0.25);
+  transform: translateY(-5px);
+  background-color: #fff0e9;
+}
+
+.card .number {
+  font-weight: 700;
+  font-size: 28px;
+  color: #d85d31;
+  margin-bottom: 8px;
+  user-select: none;
+}
+
+.card h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #d85d31;
+  margin: 0 0 10px 0;
+  user-select: none;
+}
+
+.card p {
+  font-size: 14px;
+  color: #864a2f;
+  margin: 0 0 10px 0;
+}
+
+.status {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+  color: white;
+  user-select: none;
+}
+
+.completed {
+  background-color: #eb984e; /* cam đào nhẹ */
+}
+
+.pending {
+  background-color: #f5b041; /* cam vàng */
+}
+
+.footer-note {
+  text-align: center;
+  margin-top: 35px;
+  font-style: italic;
+  color: #a64b2a;
+  font-size: 14px;
+  user-select: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.back-container {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #d85d31;
+  font-weight: 600;
+  border: 2px solid #d85d31;
+  padding: 8px 20px;
+  border-radius: 25px;
+  background-color: transparent;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(255, 157, 104, 0.2);
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  background-color: rgba(255, 157, 104, 0.15);
+  box-shadow: 0 6px 14px rgba(255, 152, 106, 0.3);
+}
